@@ -1,0 +1,1 @@
+"""Panic detection placeholder."""

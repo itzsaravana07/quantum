@@ -1,0 +1,1 @@
+"""Devices seed placeholder."""

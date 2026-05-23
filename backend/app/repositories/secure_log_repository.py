@@ -1,0 +1,1 @@
+"""Secure log repository placeholder."""

@@ -1,0 +1,1 @@
+"""Healthcheck script placeholder."""

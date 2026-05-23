@@ -1,0 +1,1 @@
+"""Touch trigger handler placeholder."""

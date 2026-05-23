@@ -1,0 +1,1 @@
+"""Reset database script placeholder."""

@@ -1,0 +1,1 @@
+"""Device status monitor placeholder."""

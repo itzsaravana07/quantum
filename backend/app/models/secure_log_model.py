@@ -1,0 +1,1 @@
+"""Secure log model placeholder."""

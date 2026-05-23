@@ -1,0 +1,1 @@
+"""Setup supabase script placeholder."""

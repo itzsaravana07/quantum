@@ -1,0 +1,1 @@
+"""Seed DB script placeholder."""
